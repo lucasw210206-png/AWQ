@@ -1,0 +1,4 @@
+transformers>=4.38,<5
+accelerate>=0.27,<0.29
+sentencepiece>=0.1.99
+pytest>=8.0
